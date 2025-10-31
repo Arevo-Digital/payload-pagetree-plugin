@@ -1,0 +1,32 @@
+# Don't publish these files to npm
+*.log
+.DS_Store
+node_modules
+.env
+.env.*
+*.db
+*.db-*
+
+# Test files
+*.test.ts
+*.spec.ts
+__tests__
+coverage
+
+# Build artifacts
+build
+.next
+
+# Source files (we publish the compiled dist folder)
+index.ts
+admin/**/*.ts
+admin/**/*.tsx
+shared/**/*.ts
+tsconfig.json
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
